@@ -5,7 +5,7 @@
 | Method | URL | Description |
 |---|---|---|
 ||  **Authentication**  ||
-| POST | [/api/v1/auth](API/auth) | Test a login/password |
+| POST | [/api/v1/auth](auth) | Test a login/password |
 ||  **BodyType**  ||
 | GET | [/api/v1/bodyType](API/bodyType) | Gets all body types |
 | GET | [/api/v1/bodyType/${id}](API/bodyType) | Gets a body type by its Id|
