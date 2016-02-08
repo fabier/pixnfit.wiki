@@ -1,3 +1,3 @@
 Welcome to the PixnFit wiki!
 
-Checkout the [API Documentation](API) !
+Checkout the [API Documentation](../../blob/master/README.md) !
